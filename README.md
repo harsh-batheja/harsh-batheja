@@ -190,10 +190,10 @@ Before that I was the <b>sole infrastructure owner</b> for a smart-building orga
 
 | | |
 |:---|:---|
-| 🤖 **agent-orchestrator** | 45 PRs merged to main · 49 PRs reviewed · 17th of 153 contributors · 16k ⭐ project |
-| 🖥️ **OpenHands** | 1 merged PR · 96k ⭐ project |
+| 🤖 **agent-orchestrator** | 45 PRs merged to main · 49 PRs reviewed · 17th of 153 contributors · 16.1k ⭐ project |
+| 🖥️ **OpenHands** | 1 merged PR · 96.1k ⭐ project |
 
-<sub>Updated automatically from the GitHub API · 2026-12-22</sub>
+<sub>Updated automatically from the GitHub API · 2026-12-23</sub>
 
 </div>
 <!--STATS:END-->
